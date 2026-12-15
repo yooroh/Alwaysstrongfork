@@ -1,18 +1,41 @@
+# AlwaysStrongFork
+
+Always Strong Fork — улучшенная версия Always Strong! 🛡️ Скрытие ROOT-прав ✅ Поддержка 3 галочек Play Integrity 🔄 Автоматическая проверка целостности ⚡ Стабильность и оптимизация 🔒 Повышенная защита от обнаружения ROOT Цель: максимальная стабильность
+
+[![Build](https://github.com/zaigraevstepan7-afk/Alwaysstrongfork/actions/workflows/build.yml/badge.svg)](https://github.com/zaigraevstepan7-afk/Alwaysstrongfork/actions/workflows/build.yml) [![Release](https://img.shields.io/github/v/release/zaigraevstepan7-afk/Alwaysstrongfork)](https://github.com/zaigraevstepan7-afk/Alwaysstrongfork/releases/latest) [![License](https://img.shields.io/badge/license-GPL--3.0-blue)](LICENSE) [![Android](https://img.shields.io/badge/Android-10%2B-green)](#requirements) [![Telegram](https://img.shields.io/badge/Telegram-alwaysstrongfork-26A5E4?logo=telegram)](https://t.me/alwaysstrongfork)
+
+## Table of contents
+
+- [Features](#features)
+- [Requirements](#requirements)
+- [Choose a ZIP](#choose-a-zip)
+- [Optional mount isolation companion](#optional-mount-isolation-companion)
+- [Installation](#installation)
+- [First launch and WebUI](#first-launch-and-webui)
+- [How to check Play Integrity](#how-to-check-play-integrity)
+- [Automatic repair](#automatic-repair)
+- [Settings](#settings)
+- [Optional target hiding (Magisk)](#optional-target-hiding-magisk)
+- [Startup property checks](#startup-property-checks)
+- [Boot-safe recovery](#boot-safe-recovery)
+- [Data locations](#data-locations)
+- [Troubleshooting](#troubleshooting)
+- [Builds and releases](#builds-and-releases)
+- [GitHub Actions](#github-actions)
+- [Local builds](#local-builds)
+- [Authors and upstream components](#authors-and-upstream-components)
+- [Support](#support)
+- [Limitations and license](#limitations-and-license)
+
+---
+
 <div align="center">
 
 <img src="banner.png" alt="AlwaysStrongFork" width="760">
 
-# AlwaysStrongFork
-
 **Play Integrity, keybox management, and recovery in one module.**
 
 **Fork author: [@SUKISU_ULTR4](https://t.me/SUKISU_ULTR4)**
-
-[![Build](https://github.com/zaigraevstepan7-afk/Alwaysstrongfork/actions/workflows/build.yml/badge.svg)](https://github.com/zaigraevstepan7-afk/Alwaysstrongfork/actions/workflows/build.yml)
-[![Release](https://img.shields.io/github/v/release/zaigraevstepan7-afk/Alwaysstrongfork)](https://github.com/zaigraevstepan7-afk/Alwaysstrongfork/releases/latest)
-[![License](https://img.shields.io/badge/license-GPL--3.0-blue)](LICENSE)
-[![Android](https://img.shields.io/badge/Android-10%2B-green)](#requirements)
-[![Telegram](https://img.shields.io/badge/Telegram-alwaysstrongfork-26A5E4?logo=telegram)](https://t.me/alwaysstrongfork)
 
 [**Download ZIP**](https://github.com/zaigraevstepan7-afk/Alwaysstrongfork/releases/latest) · [Installation](#installation) · [Check your results](#how-to-check-play-integrity) · [Support](#support)
 
@@ -283,3 +306,11 @@ The module does not create a Google-trusted keybox, physically relock the bootlo
 Passing build tests does not replace boot and runtime testing on a specific Android device. CI does not install release ZIPs on a physical phone.
 
 **GPL-3.0** — see [LICENSE](LICENSE). Third-party component licenses are available in their respective upstream projects.
+
+## Contributing
+
+Open an issue before a large change.
+
+## License
+
+`GPL-3.0` — see [LICENSE](LICENSE), which is the original licence and has not been modified.
